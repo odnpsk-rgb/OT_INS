@@ -1,0 +1,354 @@
+[14:25:51] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS
+[14:25:51] Неподдерживаемый формат изображения. Поддерживаем: JPG, JPEG, PNG
+[14:29:01] Запущен анализ для C:\Use
+rs\user\Desktop\Проекты\OT_INS\12.png
+[14:29:01] Файл не найден: C:\Use
+rs\user\Desktop\Проекты\OT_INS\12.png
+[14:29:28] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:29:28] Отправка запроса в OpenAI для анализа изображения.
+[14:29:48] Retrying request to /chat/completions in 0.392818 seconds
+[14:29:50] Retrying request to /chat/completions in 0.981331 seconds
+[14:29:56] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+[14:29:57] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:29:57] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:30:11] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:30:11] Отправка запроса в OpenAI для анализа изображения.
+[14:30:15] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+[14:30:16] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:30:16] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:33:54] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:33:54] Отправка запроса в OpenAI для анализа изображения.
+[14:33:59] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+[14:34:00] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 155, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 152, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:34:00] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 155, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 152, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK.")
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK.
+[14:35:08] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:35:08] Отправка запроса в OpenAI для анализа изображения.
+[14:35:13] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+[14:35:13] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: NotFoundError("Error code: 404 - {'error': {'message': 'The model `gpt-4-vision-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}"); client.responses.create error: TypeError("Responses.create() got an unexpected keyword argument 'max_tokens'"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: TypeError("Responses.create() got an unexpected keyword argument 'max_tokens'")
+[14:35:13] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: NotFoundError("Error code: 404 - {'error': {'message': 'The model `gpt-4-vision-preview` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}"); client.responses.create error: TypeError("Responses.create() got an unexpected keyword argument 'max_tokens'"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: TypeError("Responses.create() got an unexpected keyword argument 'max_tokens'")
+[14:38:24] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:38:24] Отправка запроса в OpenAI для анализа изображения.
+[14:38:29] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:38:29] Retrying request to /chat/completions in 0.451310 seconds
+[14:38:34] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:38:34] Retrying request to /chat/completions in 0.855027 seconds
+[14:38:39] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:38:44] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:38:49] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:38:49] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 304768. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:38:49] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 304768. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:40:10] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:40:11] Исходный размер файла: 912825 байт, после сжатия: 821813 байт
+[14:40:11] Отправка запроса в OpenAI для анализа изображения.
+[14:40:16] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:40:16] Retrying request to /chat/completions in 0.420445 seconds
+[14:40:19] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:40:19] Retrying request to /chat/completions in 0.962558 seconds
+[14:40:23] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:40:26] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:40:32] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:40:32] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 184, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 181, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 274431. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:40:32] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 184, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 181, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 274431. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:43:13] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:43:13] Исходный размер файла: 912825 байт, после сжатия: 271796 байт
+[14:43:13] Отправка запроса в OpenAI для анализа изображения.
+[14:43:16] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:43:16] Retrying request to /chat/completions in 0.379430 seconds
+[14:43:17] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:43:17] Retrying request to /chat/completions in 0.777829 seconds
+[14:43:19] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[14:43:21] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:43:23] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[14:43:23] Ошибка при обращении к OpenAI API
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 184, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 181, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 91092. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:43:23] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 184, in analyze_construction_safety
+    resp = _call_openai(prompt)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 181, in _call_openai
+    raise RuntimeError("Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: " + "; ".join(failures))
+RuntimeError: Не удалось вызвать OpenAI API с текущей версией SDK. Подробности: client.chat.completions.create error: RateLimitError("Error code: 429 - {'error': {'message': 'Request too large for gpt-4o in organization org-Cn6N1DcDzI95UaO2EN4d0aC7 on tokens per min (TPM): Limit 30000, Requested 91092. The input or output tokens must be reduced in order to run successfully. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}"); client.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}"); openai.ChatCompletion.create error: APIRemovedInV1('\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n'); openai.responses.create error: BadRequestError("Error code: 400 - {'error': {'message': 'Your input exceeds the context window of this model. Please adjust your input and try again.', 'type': 'invalid_request_error', 'param': 'input', 'code': 'context_length_exceeded'}}")
+[14:46:24] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:46:25] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[14:46:25] Отправка запроса в OpenAI для анализа изображения.
+[14:46:33] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[14:46:33] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 274, in analyze_construction_safety
+    violations = _extract_json_from_text(content)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 33, in _extract_json_from_text
+    raise ValueError("Не удалось распарсить JSON из ответа модели.")
+ValueError: Не удалось распарсить JSON из ответа модели.
+[14:47:40] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:47:40] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[14:47:40] Отправка запроса в OpenAI для анализа изображения.
+[14:47:55] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[14:47:55] Сохранил raw output модели в reports\last_model_output.txt
+[14:47:55] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 286, in analyze_construction_safety
+    violations = _extract_json_from_text(content)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 33, in _extract_json_from_text
+    raise ValueError("Не удалось распарсить JSON из ответа модели.")
+ValueError: Не удалось распарсить JSON из ответа модели.
+[14:58:14] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[14:58:15] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[14:58:18] Ошибка при загрузке изображения на хостинг
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.
+[14:58:18] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.
+[15:27:28] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[15:27:28] [33mPress CTRL+C to quit[0m
+[15:27:54] 127.0.0.1 - - [03/Feb/2026 15:27:54] "GET / HTTP/1.1" 200 -
+[15:27:54] 127.0.0.1 - - [03/Feb/2026 15:27:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[15:27:54] 127.0.0.1 - - [03/Feb/2026 15:27:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[15:28:15] Файл загружен через веб: C:\Users\user\Desktop\Проекты\OT_INS\uploads\20260203_152815_12.png
+[15:28:16] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[15:28:18] Ошибка при загрузке изображения на хостинг
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.
+[15:28:18] Ошибка анализа изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\web_app.py", line 87, in upload
+    violations = analyze_construction_safety(str(save_path))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 153, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 150, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Укажите IMGUR_CLIENT_ID в окружении или проверьте сеть.
+[15:28:18] 127.0.0.1 - - [03/Feb/2026 15:28:18] "[32mPOST /upload HTTP/1.1[0m" 302 -
+[15:28:18] 127.0.0.1 - - [03/Feb/2026 15:28:18] "GET / HTTP/1.1" 200 -
+[15:30:35] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[15:30:36] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[15:30:40] Ошибка при загрузке изображения на хостинг
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Попробуйте включить IMGUR_CLIENT_ID или проверить сетевые ограничения.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Попробуйте включить IMGUR_CLIENT_ID или проверить сетевые ограничения.
+[15:30:40] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 160, in analyze_construction_safety
+    image_url = _upload_bytes_return_url(img_bytes, filename=f"photo{suffix}", mime_type=mime)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 157, in _upload_bytes_return_url
+    raise RuntimeError("Не удалось загрузить изображение на внешний хостинг. Попробуйте включить IMGUR_CLIENT_ID или проверить сетевые ограничения.")
+RuntimeError: Не удалось загрузить изображение на внешний хостинг. Попробуйте включить IMGUR_CLIENT_ID или проверить сетевые ограничения.
+[15:42:15] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[15:42:15] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[15:42:16] Uploading image to OpenAI Files API...
+[15:42:18] HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+[15:42:18] Uploaded file id: file-6K5KU2SRmXhikaKag1A7pR
+[15:42:19] Calling Responses API with uploaded file_id...
+[15:42:20] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[15:42:20] Ошибка при вызове Responses API с file_id
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 175, in analyze_construction_safety
+    resp = client.responses.create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\resources\responses\responses.py", line 866, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\_base_client.py", line 1294, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\_base_client.py", line 1067, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Invalid input: Expected context stuffing file type to be a supported format: .art, .bat, .brf, .c, .cls, .css, .diff, .eml, .es, .h, .hs, .htm, .html, .ics, .ifb, .java, .js, .json, .ksh, .ltx, .mail, .markdown, .md, .mht, .mhtml, .mjs, .nws, .patch, .pdf, .pl, .pm, .pot, .py, .rst, .scala, .sh, .shtml, .srt, .sty, .tex, .text, .txt, .vcf, .vtt, .xml, .yaml, .yml but got .png.', 'type': 'invalid_request_error', 'param': 'input', 'code': None}}
+[15:42:20] Отправка запроса в OpenAI для анализа изображения.
+[15:42:25] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[15:42:25] Сохранил raw output модели в reports\last_model_output.txt
+[15:42:25] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 329, in analyze_construction_safety
+    violations = _extract_json_from_text(content)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 33, in _extract_json_from_text
+    raise ValueError("Не удалось распарсить JSON из ответа модели.")
+ValueError: Не удалось распарсить JSON из ответа модели.
+[15:44:40] Запущен анализ для C:\Users\user\Desktop\Проекты\OT_INS\12.png
+[15:44:40] Исходный размер файла: 912825 байт, после сжатия: 75948 байт (max_dim=250, quality=30)
+[15:44:40] Uploading image to OpenAI Files API...
+[15:44:43] HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+[15:44:43] Uploaded file id: file-7D3qdizFDbd82iLoKBumm3
+[15:44:43] Calling Responses API with uploaded file_id...
+[15:44:45] HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 400 Bad Request"
+[15:44:45] Ошибка при вызове Responses API с file_id
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 175, in analyze_construction_safety
+    resp = client.responses.create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\resources\responses\responses.py", line 866, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\_base_client.py", line 1294, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\venv\Lib\site-packages\openai\_base_client.py", line 1067, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Invalid input: Expected context stuffing file type to be a supported format: .art, .bat, .brf, .c, .cls, .css, .diff, .eml, .es, .h, .hs, .htm, .html, .ics, .ifb, .java, .js, .json, .ksh, .ltx, .mail, .markdown, .md, .mht, .mhtml, .mjs, .nws, .patch, .pdf, .pl, .pm, .pot, .py, .rst, .scala, .sh, .shtml, .srt, .sty, .tex, .text, .txt, .vcf, .vtt, .xml, .yaml, .yml but got .png.', 'type': 'invalid_request_error', 'param': 'input', 'code': None}}
+[15:44:45] Отправка запроса в OpenAI для анализа изображения.
+[15:44:48] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[15:44:48] Сохранил raw output модели в reports\last_model_output.txt
+[15:44:48] Ошибка при анализе изображения
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\Проекты\OT_INS\safety_inspector.py", line 59, in main
+    violations = analyze_construction_safety(image_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 329, in analyze_construction_safety
+    violations = _extract_json_from_text(content)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\Проекты\OT_INS\image_analyzer.py", line 33, in _extract_json_from_text
+    raise ValueError("Не удалось распарсить JSON из ответа модели.")
+ValueError: Не удалось распарсить JSON из ответа модели.
